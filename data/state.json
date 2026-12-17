@@ -1,12 +1,12 @@
 {
   "version": "2.0",
   "ticker": "VWCE.DE",
-  "processed_days": 28,
-  "last_processed_date": "2026-12-15",
+  "processed_days": 29,
+  "last_processed_date": "2026-12-17",
   "accounts": {
     "SMA200": {
-      "cash": 888.6693085924213,
-      "units": 0.0,
+      "cash": 0.0,
+      "units": 5.333302242330128,
       "trades": [
         {
           "date": "2026-11-06",
@@ -71,6 +71,14 @@
           "units": 5.496533,
           "fee": 0.89,
           "reason": "Koers onder SMA200"
+        },
+        {
+          "date": "2026-12-17",
+          "side": "KOOP",
+          "price": 166.46,
+          "units": 5.333302,
+          "fee": 0.89,
+          "reason": "Koers boven SMA200"
         }
       ],
       "history": [
@@ -185,11 +193,15 @@
         {
           "date": "2026-12-15",
           "equity": 888.67
+        },
+        {
+          "date": "2026-12-17",
+          "equity": 887.78
         }
       ],
-      "equity": 888.67,
-      "return_eur": -111.33,
-      "return_percent": -11.13
+      "equity": 887.78,
+      "return_eur": -112.22,
+      "return_percent": -11.22
     },
     "RSI": {
       "cash": 0.0,
@@ -316,11 +328,15 @@
         {
           "date": "2026-12-15",
           "equity": 1015.18
+        },
+        {
+          "date": "2026-12-17",
+          "equity": 1043.64
         }
       ],
-      "equity": 1015.18,
-      "return_eur": 15.18,
-      "return_percent": 1.52
+      "equity": 1043.64,
+      "return_eur": 43.64,
+      "return_percent": 4.36
     },
     "COMBI": {
       "cash": 938.289365680845,
@@ -470,6 +486,10 @@
         },
         {
           "date": "2026-12-15",
+          "equity": 938.29
+        },
+        {
+          "date": "2026-12-17",
           "equity": 938.29
         }
       ],
@@ -646,14 +666,20 @@
       "price": 161.92,
       "sma200": 162.5398,
       "rsi14": 56.9
+    },
+    {
+      "date": "2026-12-17",
+      "price": 166.46,
+      "sma200": 162.7068,
+      "rsi14": 52.33
     }
   ],
   "started_at": "2026-11-07T10:07:46.815519+00:00",
-  "latest_date": "2026-12-15",
-  "latest_price": 161.92,
-  "latest_sma200": 162.5398,
-  "latest_rsi14": 56.9,
-  "progress_percent": 93.3,
+  "latest_date": "2026-12-17",
+  "latest_price": 166.46,
+  "latest_sma200": 162.7068,
+  "latest_rsi14": 52.33,
+  "progress_percent": 96.7,
   "status": "Paper trading actief",
   "strategy_descriptions": {
     "SMA200": "Koop boven SMA200; verkoop eronder",

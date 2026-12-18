@@ -1,8 +1,8 @@
 {
   "version": "2.0",
   "ticker": "VWCE.DE",
-  "processed_days": 29,
-  "last_processed_date": "2026-12-17",
+  "processed_days": 30,
+  "last_processed_date": "2026-12-18",
   "accounts": {
     "SMA200": {
       "cash": 0.0,
@@ -197,11 +197,15 @@
         {
           "date": "2026-12-17",
           "equity": 887.78
+        },
+        {
+          "date": "2026-12-18",
+          "equity": 902.82
         }
       ],
-      "equity": 887.78,
-      "return_eur": -112.22,
-      "return_percent": -11.22
+      "equity": 902.82,
+      "return_eur": -97.18,
+      "return_percent": -9.72
     },
     "RSI": {
       "cash": 0.0,
@@ -332,11 +336,15 @@
         {
           "date": "2026-12-17",
           "equity": 1043.64
+        },
+        {
+          "date": "2026-12-18",
+          "equity": 1061.32
         }
       ],
-      "equity": 1043.64,
-      "return_eur": 43.64,
-      "return_percent": 4.36
+      "equity": 1061.32,
+      "return_eur": 61.32,
+      "return_percent": 6.13
     },
     "COMBI": {
       "cash": 938.289365680845,
@@ -490,6 +498,10 @@
         },
         {
           "date": "2026-12-17",
+          "equity": 938.29
+        },
+        {
+          "date": "2026-12-18",
           "equity": 938.29
         }
       ],
@@ -672,15 +684,21 @@
       "price": 166.46,
       "sma200": 162.7068,
       "rsi14": 52.33
+    },
+    {
+      "date": "2026-12-18",
+      "price": 169.28,
+      "sma200": 162.8105,
+      "rsi14": 53.28
     }
   ],
   "started_at": "2026-11-07T10:07:46.815519+00:00",
-  "latest_date": "2026-12-17",
-  "latest_price": 166.46,
-  "latest_sma200": 162.7068,
-  "latest_rsi14": 52.33,
-  "progress_percent": 96.7,
-  "status": "Paper trading actief",
+  "latest_date": "2026-12-18",
+  "latest_price": 169.28,
+  "latest_sma200": 162.8105,
+  "latest_rsi14": 53.28,
+  "progress_percent": 100,
+  "status": "30-daagse test afgerond",
   "strategy_descriptions": {
     "SMA200": "Koop boven SMA200; verkoop eronder",
     "RSI": "Koop bij RSI < 30; verkoop bij RSI > 70",

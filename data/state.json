@@ -1,8 +1,8 @@
 {
   "version": "2.0",
   "ticker": "VWCE.DE",
-  "processed_days": 33,
-  "last_processed_date": "2026-12-28",
+  "processed_days": 34,
+  "last_processed_date": "2026-12-29",
   "accounts": {
     "SMA200": {
       "cash": 0.0,
@@ -213,11 +213,15 @@
         {
           "date": "2026-12-28",
           "equity": 915.3
+        },
+        {
+          "date": "2026-12-29",
+          "equity": 918.18
         }
       ],
-      "equity": 915.3,
-      "return_eur": -84.7,
-      "return_percent": -8.47
+      "equity": 918.18,
+      "return_eur": -81.82,
+      "return_percent": -8.18
     },
     "RSI": {
       "cash": 0.0,
@@ -364,11 +368,15 @@
         {
           "date": "2026-12-28",
           "equity": 1075.99
+        },
+        {
+          "date": "2026-12-29",
+          "equity": 1079.38
         }
       ],
-      "equity": 1075.99,
-      "return_eur": 75.99,
-      "return_percent": 7.6
+      "equity": 1079.38,
+      "return_eur": 79.38,
+      "return_percent": 7.94
     },
     "COMBI": {
       "cash": 938.289365680845,
@@ -538,6 +546,10 @@
         },
         {
           "date": "2026-12-28",
+          "equity": 938.29
+        },
+        {
+          "date": "2026-12-29",
           "equity": 938.29
         }
       ],
@@ -744,13 +756,19 @@
       "price": 171.62,
       "sma200": 163.1603,
       "rsi14": 51.87
+    },
+    {
+      "date": "2026-12-29",
+      "price": 172.16,
+      "sma200": 163.2842,
+      "rsi14": 57.56
     }
   ],
   "started_at": "2026-11-07T10:07:46.815519+00:00",
-  "latest_date": "2026-12-28",
-  "latest_price": 171.62,
-  "latest_sma200": 163.1603,
-  "latest_rsi14": 51.87,
+  "latest_date": "2026-12-29",
+  "latest_price": 172.16,
+  "latest_sma200": 163.2842,
+  "latest_rsi14": 57.56,
   "progress_percent": 100,
   "status": "30-daagse test afgerond",
   "strategy_descriptions": {
